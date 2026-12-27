@@ -1,0 +1,215 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap');
+
+:root {
+  font-family: 'DM Sans', sans-serif;
+  color: #28234b;
+  background: #f2f0ff;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f0edff, #f8f7ff 55%, #e9eaff);
+  color: #28234b;
+}
+
+button, input, select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+  transition: .2s ease;
+}
+
+button:hover {
+  transform: translateY(-2px);
+}
+
+input, select {
+  color: #302a55 !important;
+  background: #fff !important;
+  border: 1px solid #ddd7f8 !important;
+  border-radius: 12px !important;
+  padding: 12px 15px !important;
+  outline: none;
+}
+
+input:focus, select:focus {
+  border-color: #8065df !important;
+  box-shadow: 0 0 0 4px rgba(128,101,223,.12);
+}
+
+input::placeholder {
+  color: #aaa5c1 !important;
+}
+
+/* Sidebar */
+aside {
+  background: linear-gradient(180deg, #292052, #43318c 60%, #5943ae) !important;
+  color: #fff !important;
+  box-shadow: 5px 0 25px rgba(44,31,100,.13);
+}
+
+aside a, aside button {
+  border-radius: 11px;
+  transition: .2s ease;
+}
+
+aside a:hover, aside button:hover {
+  background: rgba(255,255,255,.13) !important;
+}
+
+/* Main dashboard */
+#root {
+  min-height: 100vh;
+}
+
+main {
+  color: #302a55;
+}
+
+h1, h2, h3, h4 {
+  font-family: 'Manrope', sans-serif;
+  color: #30265f;
+  letter-spacing: -.5px;
+}
+
+/* Header banner */
+header {
+  background: linear-gradient(115deg, #4d36a5, #7658d5 60%, #9a7bea) !important;
+  color: white !important;
+  border-radius: 20px !important;
+  box-shadow: 0 12px 30px rgba(91,65,174,.2);
+}
+
+header h1, header h2, header h3, header p {
+  color: white !important;
+}
+
+/* Metric cards */
+[class*="stat"], [class*="Stat"] {
+  border: 1px solid #e2dcff !important;
+  border-radius: 17px !important;
+  background: linear-gradient(145deg, #fff, #f1edff) !important;
+  box-shadow: 0 7px 22px rgba(72,55,139,.07) !important;
+  transition: .2s ease;
+}
+
+[class*="stat"]:hover, [class*="Stat"]:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 25px rgba(72,55,139,.13) !important;
+}
+
+/* Search and filters */
+input, select {
+  min-height: 42px;
+}
+
+/* NDR table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 7px 24px rgba(72,55,139,.06);
+}
+
+th {
+  background: #eae5ff !important;
+  color: #59449e !important;
+  font-size: 11px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: .6px;
+  padding: 15px !important;
+}
+
+td {
+  padding: 15px !important;
+  color: #514b6c;
+  border-bottom: 1px solid #f0edfa !important;
+  font-size: 13px;
+}
+
+tbody tr:hover td {
+  background: #f8f6ff !important;
+}
+
+/* Footer */
+footer {
+  color: #716b8c;
+  font-size: 12px;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c7bbed;
+  border-radius: 10px;
+}
+
+@media (max-width: 768px) {
+  main {
+    padding: 16px !important;
+  }
+
+  table {
+    min-width: 650px;
+  }
+}
+
+/* ===== FINAL CSS FIX ===== */
+
+@media (max-width: 768px) {
+  main {
+    padding: 16px !important;
+  }
+
+  table {
+    min-width: 650px;
+  }
+}
+
+/* Keep the dashboard background consistent */
+body {
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* Improve search field */
+input {
+  background: #ffffff !important;
+  color: #30265f !important;
+}
+
+/* Improve buttons */
+button {
+  transition: all 0.2s ease;
+}
+
+/* Table readability */
+tbody tr:last-child td {
+  border-bottom: none !important;
+}
+
+/* Footer spacing */
+footer {
+  margin-top: 24px;
+  padding: 18px 4px;
+}
+
+/* ===== END ===== */
+
