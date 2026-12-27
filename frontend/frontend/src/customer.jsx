@@ -2,7 +2,7 @@
 import { createRoot } from "react-dom/client";
 import "./customer.css";
 
-const API = "http://localhost:5000";
+const const API = import.meta.env.VITE_API_URL || "http://localhost:5000";
 
 function CustomerChat() {
     const [awb, setAwb] = useState("");
